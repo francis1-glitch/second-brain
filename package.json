@@ -1,0 +1,23 @@
+{
+  "name": "second-brain",
+  "version": "1.0.0",
+  "description": "A personal knowledge base app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "knowledge-base",
+    "notes",
+    "personal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.8.0",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
